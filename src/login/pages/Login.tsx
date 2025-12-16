@@ -35,7 +35,8 @@ export default function SimpleRealUILogin(props: PageProps<Extract<KcContext, { 
 
             <div className="login-content">
                 <img
-                    src="/Acleda-logo.png"
+                    src="https://i.postimg.cc/kgZ1gdQS/Acleda-logo.png"
+                    // src={logoImage}
                     alt="Company Logo"
                     className="logo-top"
                 />
@@ -47,7 +48,8 @@ export default function SimpleRealUILogin(props: PageProps<Extract<KcContext, { 
                             <div className="login-image-side md-hidden">
                                 <div className="login-image-wrapper">
                                     <img
-                                        src="/ACLEDA107.png"
+                                        //  src="https://i.postimg.cc/1XfswQjk/ACLEDA107.png"
+                                        src="/images/ACLEDA107.png"
                                         alt="Login Animation"
                                         className="login-image"
                                     />
@@ -60,18 +62,15 @@ export default function SimpleRealUILogin(props: PageProps<Extract<KcContext, { 
                                 <div className="login-header">
                                     <div className="login-header-logo-wrapper">
                                         <img
-                                            src="/AC-LOGO101.png"
+                                            src="https://i.postimg.cc/KjJQSXcP/AC-LOGO101.png"
+                                            // src={logoImage101}
                                             alt="Company Logo"
                                             className="login-header-logo"
                                         />
                                     </div>
 
-                                    <h1 className="login-title">
-                                        ACLEDA MIS
-                                    </h1>
-                                    <p className="login-subtitle">
-                                        Welcome Back login to your account!
-                                    </p>
+                                    <h1 className="login-title">ACLEDA MIS</h1>
+                                    <p className="login-subtitle">Welcome Back login to your account!</p>
                                 </div>
 
                                 {/* Form */}
@@ -87,9 +86,7 @@ export default function SimpleRealUILogin(props: PageProps<Extract<KcContext, { 
                                 >
                                     {/* Show error messages */}
                                     {messagesPerField.existsError("username", "password") && (
-                                        <div className="login-error">
-                                            {messagesPerField.getFirstError("username", "password")}
-                                        </div>
+                                        <div className="login-error">{messagesPerField.getFirstError("username", "password")}</div>
                                     )}
 
                                     {/* Username Field */}
@@ -121,11 +118,7 @@ export default function SimpleRealUILogin(props: PageProps<Extract<KcContext, { 
                                     {/* Login Button */}
                                     <div className="login-button-wrapper">
                                         <input type="hidden" name="credentialId" value={auth.selectedCredential} />
-                                        <button
-                                            type="submit"
-                                            disabled={isLoginButtonDisabled}
-                                            className="login-button"
-                                        >
+                                        <button type="submit" disabled={isLoginButtonDisabled} className="login-button">
                                             Login
                                         </button>
                                     </div>
@@ -134,8 +127,7 @@ export default function SimpleRealUILogin(props: PageProps<Extract<KcContext, { 
                                     <div className="login-quote">
                                         <span className="login-quote-text">
                                             Management's job is to optimize the whole system.
-                                            <br />
-                                            A good system shortens the road to the goal.
+                                            <br />A good system shortens the road to the goal.
                                         </span>
                                     </div>
                                 </form>
@@ -150,9 +142,7 @@ export default function SimpleRealUILogin(props: PageProps<Extract<KcContext, { 
                             <br />
                             <span>Released: January 01, 2025</span>
                         </div>
-                        <p className="login-copyright">
-                            © Copyright 2025 by ACLEDA Bank Plc. All Rights Reserved.
-                        </p>
+                        <p className="login-copyright">© Copyright 2025 by ACLEDA Bank Plc. All Rights Reserved.</p>
                     </div>
                 </div>
             </div>

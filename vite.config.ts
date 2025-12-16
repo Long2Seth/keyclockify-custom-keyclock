@@ -10,7 +10,7 @@ export default defineConfig({
         react(),
         keycloakify({
             accountThemeImplementation: "none",
-            themeName: "simple-real-ui"
+            // themeName: "simple-real-ui"
         }),
         tailwindcss()
     ],
