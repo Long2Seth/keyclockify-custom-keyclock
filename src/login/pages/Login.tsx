@@ -35,8 +35,8 @@ export default function SimpleRealUILogin(props: PageProps<Extract<KcContext, { 
 
             <div className="login-content">
                 <img
-                    src="https://i.postimg.cc/kgZ1gdQS/Acleda-logo.png"
-                    // src={logoImage}
+                    // src="https://i.postimg.cc/kgZ1gdQS/Acleda-logo.png"
+                    src="/images/Acleda-logo.png"
                     alt="Company Logo"
                     className="logo-top"
                 />
@@ -62,8 +62,8 @@ export default function SimpleRealUILogin(props: PageProps<Extract<KcContext, { 
                                 <div className="login-header">
                                     <div className="login-header-logo-wrapper">
                                         <img
-                                            src="https://i.postimg.cc/KjJQSXcP/AC-LOGO101.png"
-                                            // src={logoImage101}
+                                            // src="https://i.postimg.cc/KjJQSXcP/AC-LOGO101.png"
+                                            src="/images/AC-LOGO101.png"
                                             alt="Company Logo"
                                             className="login-header-logo"
                                         />
